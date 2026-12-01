@@ -3,7 +3,7 @@
 ## Requirements
 
 - Docker
-- Python 3.6+
+- Python 3.11+
 - openssl
 - XQuartz
 
